@@ -1,0 +1,20 @@
+{
+  "name": "Quiz Lab",
+  "short_name": "QuizLab",
+  "start_url": "https://quizlab.my.canva.site/quizlab-skpm-2025",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a9396",
+  "icons": [
+    {
+      "src": "icon192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
